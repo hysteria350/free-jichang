@@ -1,6 +1,6 @@
-# 2026 年 12 月 15 日免费公益 V2ray/Trojan/SS/Vless/Hysteria2 节点订阅
+# 2026 年 12 月 16 日免费公益 V2ray/Trojan/SS/Vless/Hysteria2 节点订阅
 
-> 📅 最新更新：2026 年 12 月 15 日，提供美国 / 香港 / 日本 等高质量免费节点，最高速率达 20.92 MB/s（共享，多人使用可能波动）
+> 📅 最新更新：2026 年 12 月 16 日，提供美国 / 香港 / 日本 等高质量免费节点，最高速率达 20.92 MB/s（共享，多人使用可能波动）
 ---
 
 ## 一、🎁 每日更新的免费订阅服务
@@ -30,14 +30,14 @@
 
 https://ndxy.fn0821.xyz/nodes/bea18ea11793e83632afd12f9519fadc
 https://ndxy.fn0821.xyz/nodes/964162c8c1c71014c295c8fa114eb98c
-https://ndxy.fn0821.xyz/nodes/9d8ca74afa370e7b55d2b3dbc5b93e74
+https://ndxy.fn0821.xyz/nodes/f117390cfc328f6b99e32f767bb5b509
 https://ndxy.fn0821.xyz/nodes/77b2a508be974f008a1382edd37ff2cc
 https://ndxy.fn0821.xyz/nodes/c54080b7a379ebcea9059d11b350bb4a
 https://ndxy.fn0821.xyz/nodes/67b0cdbaca913c294ae57e545d2de49c
-https://ndxy.fn0821.xyz/nodes/b7f9c1ec0b5606eee27d66d78f36dd76
+https://ndxy.fn0821.xyz/nodes/d8807d26aedb7cc2042929e9039260a6
 https://ndxy.fn0821.xyz/nodes/d8daa5bb04d3bd22130db0545a6a4a93
 https://ndxy.fn0821.xyz/nodes/c21ac3331518722af4d9b9cc8947b990
-https://ndxy.fn0821.xyz/nodes/30c249c1ff18cc2cdfe0f077d2abb920
+https://ndxy.fn0821.xyz/nodes/47d928bcb88620b79f3cdbcb57bf4479
 https://ndxy.fn0821.xyz/nodes/8725cc91bc8d86c96d7785acf45b7137
 https://ndxy.fn0821.xyz/nodes/0478ee7a08c02fe341121457afa28530
 https://ndxy.fn0821.xyz/nodes/6676b6c58d05c93086ee4afe67caf980
