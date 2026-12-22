@@ -1,6 +1,6 @@
-# 2026 年 12 月 21 日免费公益 V2ray/Trojan/SS/Vless/Hysteria2 节点订阅
+# 2026 年 12 月 22 日免费公益 V2ray/Trojan/SS/Vless/Hysteria2 节点订阅
 
-> 📅 最新更新：2026 年 12 月 21 日，提供美国 / 香港 / 日本 等高质量免费节点，最高速率达 20.92 MB/s（共享，多人使用可能波动）
+> 📅 最新更新：2026 年 12 月 22 日，提供美国 / 香港 / 日本 等高质量免费节点，最高速率达 20.92 MB/s（共享，多人使用可能波动）
 ---
 
 ## 一、🎁 每日更新的免费订阅服务
@@ -39,7 +39,7 @@ https://ndxy.fn0821.xyz/nodes/b676eef3e8adc776bb5d9a1874ec0164
 https://ndxy.fn0821.xyz/nodes/fe65d1104e14c0cb521f65c900563644
 https://ndxy.fn0821.xyz/nodes/63e7429bb08faf715c3f2206965eb9b5
 https://ndxy.fn0821.xyz/nodes/a3aa7848e7fb5dd2f0dc67eebcb0cf5e
-https://ndxy.fn0821.xyz/nodes/faf150cd92eb356b59dc273866c5d795
+https://ndxy.fn0821.xyz/nodes/7fd88f1058afc014540382e81e56153b
 https://ndxy.fn0821.xyz/nodes/2992ba54e06d6152c3b360bd59f688f9
 https://ndxy.fn0821.xyz/nodes/ddfb494fea71bd4935c932cc4178b47a
 https://ndxy.fn0821.xyz/nodes/8c7d871d88351b7fd7b04fb84cce8c99
